@@ -13,6 +13,5 @@
 <h2>🤳Connect with me:</h2>
 
 [<img align="left" alt="Jesse | LinkedIn" width="22px" src=https://www.linkedin.com/in/jesse-corona-vazquez-1aab41209/ />][linkedin]
-[<img align="left" alt="Jesse | Instagram" width="22px" src=https://www.instagram.com/j3zz3_143/?hl=en />][instagram]
 
 [linkedin]: https://www.linkedin.com/in/jesse-corona-vazquez-1aab41209/
