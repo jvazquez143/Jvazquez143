@@ -4,7 +4,7 @@ Detail-oriented and adaptable I.T. professional with a strong foundation in hard
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/jvazquez143/osticket-prereqs)
+  - [osTicket: Prerequisites and Installation][(https://github.com/jvazquez143/osticket-prereqs](https://github.com/jvazquez143/osTicket---Prerequisites-and-Installation.git))
   - [osTicket: Post-Installation Configuration](https://github.com/jvazquez143/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/jvazquez143/ticket-lifecycle)
 - <b>Microsoft Azure</b>
