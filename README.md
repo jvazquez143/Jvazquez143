@@ -1,4 +1,5 @@
 <h1>Hi, I'm Jesse, an <a href=https://www.linkedin.com/in/jesse-corona-vazquez-1aab41209/>IT Professional</a>☺</h1>
+Detail-oriented and adaptable I.T. professional with a strong foundation in hardware troubleshooting, network fundamentals, and end-user support. Experienced in fast-paced environments where clear communication and quick problem-solving are essential. Passionate about resolving technical issues efficiently and ensuring seamless daily operations, and eager to bring a proactive, customer-first mindset to a growing technical team.
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
