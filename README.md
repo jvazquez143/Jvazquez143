@@ -3,13 +3,7 @@ Detail-oriented and adaptable I.T. professional with a strong foundation in hard
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-- <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation][(https://github.com/jvazquez143/osticket-prereqs](https://github.com/jvazquez143/osTicket---Prerequisites-and-Installation.git))
-  - [osTicket: Post-Installation Configuration](https://github.com/jvazquez143/post-install-config)
-  - [osTicket: Ticket Lifecycle Examples](https://github.com/jvazquez143/ticket-lifecycle)
-- <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/jvazquez143/configure-ad)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/jvazquez143/azure-network-protocols)
+What is a VPN and How to install: https://github.com/jvazquez143/VPN-setup-and-Usage-/tree/main
 
 <h2>🤳Connect with me:</h2>
 
