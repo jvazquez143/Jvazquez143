@@ -4,6 +4,7 @@ Detail-oriented and adaptable I.T. professional with a strong foundation in hard
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 What is a VPN and How to install: https://github.com/jvazquez143/VPN-setup-and-Usage-/tree/main
+
 File Sharing and Permission: https://github.com/jvazquez143/Network-File-Share-and-Permission.git
 
 <h2>🤳Connect with me:</h2>
