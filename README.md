@@ -6,7 +6,3 @@ Detail-oriented and adaptable I.T. professional with a strong foundation in hard
 What is a VPN and How to install: https://github.com/jvazquez143/VPN-setup-and-Usage-/tree/main
 
 <h2>🤳Connect with me:</h2>
-
-[<img align="left" alt="Jesse | LinkedIn" width="22px" src=https://www.linkedin.com/in/jesse-corona-vazquez-1aab41209/ />][linkedin]
-
-[linkedin]: https://www.linkedin.com/in/jesse-corona-vazquez-1aab41209/
