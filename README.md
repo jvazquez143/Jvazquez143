@@ -10,3 +10,5 @@ File Sharing and Permission: https://github.com/jvazquez143/Network-File-Share-a
 osTicket---Ticket-Lifecycle-The-different-stages: https://github.com/jvazquez143/osTicket---Ticket-Lifecycle-The-different-stages
 
 <h2>🤳Connect with me:</h2>
+
+[linkedin]: https://www.linkedin.com/in/jesse-corona-vazquez-1aab41209/
