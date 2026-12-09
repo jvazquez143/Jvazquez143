@@ -7,4 +7,6 @@ What is a VPN and How to install: https://github.com/jvazquez143/VPN-setup-and-U
 
 File Sharing and Permission: https://github.com/jvazquez143/Network-File-Share-and-Permission.git
 
+osTicket---Ticket-Lifecycle-The-different-stages: https://github.com/jvazquez143/osTicket---Ticket-Lifecycle-The-different-stages
+
 <h2>🤳Connect with me:</h2>
